@@ -13,19 +13,48 @@
       <div class="masthead">
         <div class="container">
           <h3 class="masthead-title">
-            <a href="{{ site.baseurl }}/" title="Home">{{ site.title }}</a>
-            <small>{{ site.tagline }}</small>
+            <div style="display:inline-flex; margin-top: 0.1em;">
+              <a style="margin-bottom: 0.6em;">
+                {{ site.title }}
+                <small>{{ site.tagline }}</small>
+              </a>
+            </div>
+            <ul>
+              <li><a href="{{ ' ' | relative_url }}">[About]</a></li>
+              <li><a href="{{ '/#news' | relative_url }}">[News]</a></li>
+              <li><a href="{{ '/research/' | relative_url }}">[Research]</a></li>
+              <li><a href="{{ '/publications/' | relative_url }}">[Publications]</a></li>
+              <li><a href="{{ '/cv/' | relative_url }}">[CV]</a></li>
+            </ul>
           </h3>
         </div>
       </div>
 
+    <!-- </div>
+    <div class="wrap">   -->
       <div class="container content">
         {{ content }}
       </div>
     </div>
 
-    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+    <!-- <label for="sidebar-checkbox" class="sidebar-toggle"></label>
 
-    <script src='{{ site.baseurl }}/public/js/script.js'></script>
+    <script>
+      (function(document) {
+        var toggle = document.querySelector('.sidebar-toggle');
+        var sidebar = document.querySelector('#sidebar');
+        var checkbox = document.querySelector('#sidebar-checkbox');
+
+        document.addEventListener('click', function(e) {
+          var target = e.target;
+
+          if(!checkbox.checked ||
+             sidebar.contains(target) ||
+             (target === checkbox || target === toggle)) return;
+
+          checkbox.checked = false;
+        }, false);
+      })(document);
+    </script> -->
   </body>
 </html>

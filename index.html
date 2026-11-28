@@ -2,36 +2,67 @@
 layout: default
 title: Home
 ---
+<style>
+  /* p {
+    font-size: 14px;
+    text-align: justify;
+  } */
+  
+  .post-meta{
+    display: flex;
+    align-items: flex-start;
+  }
+  .post-title {
+    font-size: inherit;
+    white-space: nowrap;    /* Prevent the date from breaking into multiple lines */
+    overflow: visible;       /* Hide any overflow */
+    max-width: 150px;       /* Set a maximum width for the title */
+    /* padding-right: 14px; */
+    margin-right: 7.5px;
+  }
+  @media only screen and (max-width: 480px) {
+    .im {
+      width: 50%;
+    }
+    /* p {
+    font-size: 84%;
+    text-align: justify;
+    } */
+    /* .post-title{
+      font-size: 84%;
+    } */
+  }
+  .post-content {
+    flex-grow: 1; /* Allow content to take up remaining space */
+  }
+
+</style>
+<span class="anchor" id="about"></span>
+
+<div style="margin-bottom: 1.25em; margin-top: 1.15em;">
+  <p style="font-family: 'Roboto Mono';">E-mail: absomaraj[at]gmail[dot]com</p>
+</div>
+<div style="margin-bottom: 1.25em;" class="im">
+    <img src="https://gravatar.com/userimage/254090741/696e382add278ce4faea7fed07be9210.jpeg?size=190" />
+</div>
+
+<p>Hi.</p>
+
+<p>I am currently a Project Research Scientist – I at the National Disease Modeling Consortoium (NDMC) housed within the Department of Mathematics, IIT Bombay and working on the statistical modeling for malaria incidence in India with Prof. Usha Ananthakumar. My research interests primarily lie at the intersection of statistical learning and time series with a focus on devloping robust modeling and forecasting methodology. Prior to this, I obtained my dual degree (B.Tech. + M.Tech.) from Koita Centre for Digital Health, IIT Bombay under the guidance of Prof. Usha.</p>
+
+<p>You can learn more about my work [<a href="{{ '/research/' | relative_url }}">here</a>].</p>
+
+<span class="anchor" id="news"></span>
+<h3 style="margin-top: 1em; margin-bottom: 1em;">Recent updates</h3>
 
 <div class="posts">
   {% for post in paginator.posts %}
   <div class="post">
-    <h1 class="post-title">
-      <a href="{{ post.url | absolute_url }}">
-        {{ post.title }}
-      </a>
-    </h1>
-
-    <span class="post-date">{{ post.date | date_to_string }}</span>
-
-    {{ post.content }}
+    <div class="post-meta">
+      <span class="post-title">{{ post.date | date: "%m/%y" }}</span>
+      <span class="post-content">{{ post.content }}</span>
+    </div>
   </div>
   {% endfor %}
 </div>
 
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-item older" href="{{ paginator.next_page_path | absolute_url }}">Older</a>
-  {% else %}
-    <span class="pagination-item older">Older</span>
-  {% endif %}
-  {% if paginator.previous_page %}
-    {% if paginator.page == 2 %}
-      <a class="pagination-item newer" href="{{ '/' | absolute_url }}">Newer</a>
-    {% else %}
-      <a class="pagination-item newer" href="{{ paginator.previous_page_path | absolute_url }}">Newer</a>
-    {% endif %}
-  {% else %}
-    <span class="pagination-item newer">Newer</span>
-  {% endif %}
-</div>
