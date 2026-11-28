@@ -9,7 +9,7 @@ permalink:        pretty
 title:            'Adithya Somaraj'
 tagline:          '[he/him]'
 description:      "<i>Smrt fašizmu</i>"
-url:              http://sommeraxe.github.io
+url:              https://sommeraxe.github.io
 baseurl:          ''
 paginate:         5
 paginate_path:    '/blog/page:num/'
