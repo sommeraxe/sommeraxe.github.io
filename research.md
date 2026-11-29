@@ -9,7 +9,7 @@ layout: page
 
 ### Penalized least squares framework for large-scale time series forecasting
 
-As part of a joint project between North Carolina State University and IIT Bombay (with Prof. Sujit Kumar Ghosh), we are developing a unified penalized least squares estimator using lasso-type regularization. The framework simultaneously performs automatic lag selection for autoregressive dynamics and adaptive basis expansion for smooth trend estimation. We are conducting an empirical investigation across 100,000 heterogeneous, multi-resolution time series using rolling-origin evaluation schemes and robust, scale-free accuracy metrics.
+As part of a joint project between North Carolina State University and IIT Bombay (with Prof. Sujit Ghosh), we are developing a unified penalized least squares estimator using lasso-type regularization. The framework simultaneously performs automatic lag selection for autoregressive dynamics and adaptive basis expansion for smooth trend estimation. We are conducting an empirical investigation across 100,000 heterogeneous, multi-resolution time series using rolling-origin evaluation schemes and robust, scale-free accuracy metrics.
 
 ### Sub-national malaria burden estimation in India (ICMR collaboration)
 

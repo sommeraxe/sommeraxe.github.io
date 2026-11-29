@@ -41,7 +41,7 @@
 html,
 body {
   overflow-x: visible;
-  background-color: #fffff0;
+  background-color: #f0ead6;
   
 }
 
@@ -152,11 +152,12 @@ li a {
   position: sticky;
   top: 0;
   width: 100%;
-  background-color: #fffff0;
+  background-color: #f0ead6;
   padding-top: 1rem;
   padding-bottom: 0.25rem;
   margin-bottom: 0rem;  
-  border-bottom: 1px solid #f1f1e1;
+  border-bottom: 1px solid #e6e1cf;
+  box-shadow: 0 1px 0 #fff;
 }
 .masthead-title {
   width: 130%;
