@@ -41,7 +41,7 @@
 html,
 body {
   overflow-x: visible;
-  background-color: #f0ead6;
+  background-color: #f1fffa;
   
 }
 
@@ -124,14 +124,14 @@ li a {
 .container {
   max-width: 32rem;
 }
-@media (min-width: 38em) {
+@media (min-width: 52em) {
   .container {
-    max-width: 37.5rem;
+    max-width: 42.5rem;
   }
 }
-@media (min-width: 56em) {
+@media (min-width: 77em) {
   .container {
-    max-width: 45.5rem;
+    max-width: 64rem;
   }
 }
 
@@ -152,12 +152,12 @@ li a {
   position: sticky;
   top: 0;
   width: 100%;
-  background-color: #f0ead6;
+  background-color: #f1fffa;
   padding-top: 1rem;
   padding-bottom: 0.25rem;
   margin-bottom: 0rem;  
-  border-bottom: 1px solid #e6e1cf;
-  box-shadow: 0 1px 0 #fff;
+  border-bottom: 1px solid #9effd9;
+  box-shadow: 0 1px 0 #c5ffe8;
 }
 .masthead-title {
   width: 130%;
@@ -394,7 +394,8 @@ a.sidebar-nav-item:focus {
   display: flex;
   justify-content: center;
   padding-inline: 4px;
-  border: 0.1em solid #f1f1e1;
+  border: 1px solid #9effd9;
+  box-shadow: 0 0 0 1px #c5ffe8;
   color: #303030;
 }
 .page-title,

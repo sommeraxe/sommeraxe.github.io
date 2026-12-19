@@ -53,7 +53,7 @@ html {
 
 body {
   color: #515151;
-  background-color: #f0ead6;
+  background-color: #f9fffd;
   -webkit-text-size-adjust: 100%;
       -ms-text-size-adjust: 100%;
 }
@@ -126,8 +126,8 @@ hr {
   position: relative;
   margin: 1.5rem 0;
   border: 0;
-  border-top: 1px solid #e6e1cf;
-  border-bottom: 1px solid #fff;
+  border-top: 1px solid #9effd9;
+  box-shadow: 0 1px #c5ffe8;
 }
 
 abbr {
@@ -269,7 +269,7 @@ tbody tr:nth-child(odd) th {
   margin-bottom: 1rem;
   padding: 1rem;
   color: #717171;
-  background-color: #e6e1cf;
+  background-color: #dff9ef;
 }
 
 
