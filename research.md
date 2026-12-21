@@ -23,7 +23,7 @@ Working at the National Disease Modeling Consortium (NDMC), IIT Bombay (with Pro
 
 Conducted at NDMC, IIT Bombay, this project investigated Generalized Linear Autoregressive Moving Average (GLARMA) models with a negative binomial distribution to capture overdispersion and temporal dependence in malaria incidence. To mitigate variance inflation in multi-step forecasts, I designed a stochastic Monte Carlo simulation engine using median extraction of conditional means. We demonstrated predictive stability across multiple horizons via rolling-origin cross-validation and verified distributional assumptions using Randomized Quantile Residual diagnostics.
 
-*Manuscript under review in PLOS ONE (2026).*  [<a href="">Preprint</a>]
+*Manuscript under review in PLOS ONE (2026).*  [<a href="https://doi.org/10.48550/arXiv.2606.25902">Preprint</a>]
 
 ### Modeling malaria incidence using penalized zero-inflated regression
 
@@ -33,16 +33,16 @@ At NDMC, IIT Bombay, I applied Zero-Inflated Negative Binomial regression with a
 
 In a joint project between North Carolina State University and IIT Bombay, we developed and evaluated time series models for predicting malaria cases across eight Indian states, comparing polynomial regression with seasonal components, lagged difference models, and ARIMA. Alongside model fitting, residual analysis, and rolling forecast validation, I developed an interactive R Shiny application that allows researchers and public health officials to run these predictive models for real-time forecasting and decision-making support.
 
-*Published in Malaria Journal (2025); presented at the 2023 IDM Annual Symposium.*  [<a href="">Paper</a>] [<a href="">App</a>] [<a href="">Slides</a>]
+*Published in Malaria Journal (2025).*  [<a href="https://doi.org/10.1186/s12936-025-05526-z">Paper</a>] [<a href="https://github.com/sommeraxe/malaria-ts">Code</a>]
 
 ### Statistical modeling of malaria in Maharashtra
 
 For my Master's thesis at the Koita Centre for Digital Health (KCDH), IIT Bombay (advised by Prof. Usha Ananthakumar), I applied generalized linear models to predict malaria cases across districts in Maharashtra. The study compared Poisson, negative binomial, and log-normal distributions and included an exhaustive analysis of modeling errors, alongside related statistical and machine learning modeling of malaria incidence in Mumbai.
 
-*Presented at the 44th International Symposium on Forecasting (ISF 2024); related Mumbai study published at the AIHA Workshop, ICPR 2024.*  [<a href="">Paper</a>] [<a href="">Slides</a>]
+*Presented at the 44th International Symposium on Forecasting (ISF 2024); related Mumbai study published at the AIHA Workshop, ICPR 2024.*  [<a href="https://drive.google.com/file/d/1egFzTuj1tQ7xuROspKRg-ThbP0hxKdVt/view?usp=sharing">Slides</a>]
 
 ### Transfer learning for blood cell image classification
 
 At KCDH, IIT Bombay (with Prof. Nirmal Punjabi), I evaluated pre-trained CNN architectures—ResNet-50, VGG19, ResNet-18, VGG16, and Inception V3—for erythroblast differentiation and blood cell image classification. By pairing a pre-trained ResNet-50 feature extractor with classical machine learning classifiers (k-NN, random forest, SVM, and XGBoost), we benchmarked a classifier-enhanced framework tailored to settings with limited training data.
 
-*Published in the Proceedings of ICPR 2024.*  [<a href="">Paper</a>] [<a href="">Code</a>]
+*Published in the Proceedings of ICPR 2024.*  [<a href="https://doi.org/10.1007/978-3-031-78122-3_2">Paper</a>] [<a href="https://arxiv.org/abs/2411.15592">Preprint</a>] [<a href="https://github.com/MicroBuddha/Erythroblast">Code</a>]

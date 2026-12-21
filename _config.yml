@@ -16,7 +16,7 @@ paginate_path:    '/blog/page:num/'
 
 author:
   name: 'Adithya Somaraj'
-  email: 'sommeraxe[at]gmail[dot]com'
+  email: 'absomaraj[at]gmail[dot]com'
   github: sommeraxe
   # twitter: pesteadman
   # linkedin: pesteadman

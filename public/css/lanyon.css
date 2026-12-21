@@ -46,9 +46,11 @@ body {
 }
 
 html {
-  font-family: 'Trebuchet MS';
+  font-family: 'Inter';
   font-size: 15px;
   line-height: 1.5;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
 }
 @media (max-width: 480px) {
   html {
@@ -66,7 +68,7 @@ h4 {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Trebuchet MS';
+  font-family: 'Inter';
   font-weight: 400;
   color: #303030;
   letter-spacing: -.025rem;
@@ -150,6 +152,7 @@ li a {
 .masthead {
   /* text-align: center; */
   position: sticky;
+  z-index: 5;
   top: 0;
   width: 100%;
   background-color: #f1fffa;
@@ -228,7 +231,7 @@ li a {
   width: 12.5rem;
   visibility: hidden;
   overflow-y: auto;
-  font-family: 'Trebuchet MS';
+  font-family: 'Inter';
   font-size: inherit; /* 15px */
   color: #303030;
   background-color: #fffff0;

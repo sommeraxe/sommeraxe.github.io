@@ -13,7 +13,7 @@ layout: page
 
 ## Journal articles
 
-S. K. Ghosh, U. Ananthakumar, P. D. Chougale, **A. B. Somaraj**. (2025). "Forecasting Malaria in Indian States: A Time Series Approach with R Shiny Integration." *Malaria Journal*, 24(1), 403. [<a href="https://doi.org/10.1186/s12936-025-05526-z">Paper</a>] [<a href="https://arxiv.org/abs/2412.20121">Preprint</a>] [<a href="https://github.com/sommeraxe/malaria-ts">Code</a>]
+S. K. Ghosh, U. Ananthakumar, P. D. Chougale, **A. B. Somaraj**. (2025). "Forecasting Malaria in Indian States: A Time Series Approach with R Shiny Integration." *Malaria Journal*, 24(1), 403. [<a href="https://doi.org/10.1186/s12936-025-05526-z">Paper</a>] [<a href="https://github.com/sommeraxe/malaria-ts">Code</a>]
 
 ---
 
@@ -29,6 +29,6 @@ P. D. Chougale, **A. B. Somaraj**, U. Ananthakumar. (2024). "Predicting Malaria 
 
 ## Presentations
 
-**A. B. Somaraj**, P. D. Chougale, U. Ananthakumar. (2024). "Predictive Analytics in Public Health: Forecasting Malaria Incidence in Maharashtra." *Oral Presentation at the 44th International Symposium on Forecasting (ISF 2024)*, Dijon, France. [<a href="">Slides</a>]
+**A. B. Somaraj**, P. D. Chougale, U. Ananthakumar. (2024). "Predictive Analytics in Public Health: Forecasting Malaria Incidence in Maharashtra." *Oral Presentation at the 44th International Symposium on Forecasting (ISF 2024)*, Dijon, France. [<a href="https://drive.google.com/file/d/1egFzTuj1tQ7xuROspKRg-ThbP0hxKdVt/view?usp=sharing">Slides</a>]
 
-U. Ananthakumar, **A. B. Somaraj**, A. Kataria. (2023). "Analyzing Malaria in Indian States and Modeling Future Trends." *Oral Presentation at the 2023 IDM Annual Symposium*. [<a href="">Slides</a>]
+U. Ananthakumar, **A. B. Somaraj**, A. Kataria. (2023). "Analyzing Malaria in Indian States and Modeling Future Trends." *Oral Presentation at the 2023 IDM Annual Symposium*. [<a href="https://www.idmod.org/wp-content/uploads/2023/07/Ananthakumar-Malaria-in-Indian-States.pdf">Slides</a>]
