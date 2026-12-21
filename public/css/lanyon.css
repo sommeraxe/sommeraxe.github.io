@@ -42,7 +42,7 @@ html,
 body {
   overflow-x: visible;
   background-color: #f1fffa;
-  
+  overflow-x: clip;
 }
 
 html {
@@ -186,6 +186,8 @@ li a {
 
 @media (max-width: 48em) {
   .masthead-title {
+    width: 100%;
+    margin-left: 0;
     text-align: center;
   }
   .masthead-title small {
@@ -193,6 +195,7 @@ li a {
   }
   ul {
     display: flex;
+    flex-wrap: wrap;
     margin-top: -0.5rem;
     margin-bottom: 0.5rem;
     float: none;

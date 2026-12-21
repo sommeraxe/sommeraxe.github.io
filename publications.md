@@ -7,7 +7,7 @@ layout: page
 
 ## Preprints & manuscripts under review
 
-**A. B. Somaraj**, P. D. Chougale, U. Ananthakumar, K. M. Satyanarayanan. (2026). "Count data modeling and forecasting of malaria incidence using generalized time series regression." *Manuscript under review in PLOS ONE*. [<a href="https://arxiv.org/abs/2606.25902">Preprint</a>] [<a href="https://github.com/sommeraxe/count-ts">Code</a>]
+**A. B. Somaraj**, P. D. Chougale, U. Ananthakumar, K. M. Satyanarayanan. (2026). "Count data modeling and forecasting of malaria incidence using generalized time series regression." *Manuscript under review in PLOS One*. [<a href="https://arxiv.org/abs/2606.25902">Preprint</a>] [<a href="https://github.com/sommeraxe/count-ts">Code</a>]
 
 ---
 
