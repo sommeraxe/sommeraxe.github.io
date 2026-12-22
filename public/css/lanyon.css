@@ -112,7 +112,14 @@ li a {
 
 .wrap {
   position: relative;
-  width: 100%;
+  width: 100vw;
+}
+
+/* Keep content from touching the scrollbar on narrow desktop windows */
+@media (max-width: 48em) {
+  .wrap {
+    width: 100%;
+  }
 }
 
 
