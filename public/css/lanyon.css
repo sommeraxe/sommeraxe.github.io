@@ -138,7 +138,7 @@ li a {
     max-width: 42.5rem;
   }
 }
-@media (min-width: 77em) {
+@media (min-width: 79em) {
   .container {
     max-width: 64rem;
   }
