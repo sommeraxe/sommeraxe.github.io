@@ -41,7 +41,7 @@
 html,
 body {
   overflow-x: visible;
-  background-color: #f6faf9;
+  background-color: #f4f7f6;
   overflow-x: clip;
 }
 
@@ -162,7 +162,7 @@ li a {
   z-index: 5;
   top: 0;
   width: 100%;
-  background-color: #f6faf9;
+  background-color: #f4f7f6;
   padding-top: 1rem;
   padding-bottom: 0.25rem;
   margin-bottom: 0rem;  
