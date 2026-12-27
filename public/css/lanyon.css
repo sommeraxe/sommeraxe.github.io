@@ -166,8 +166,8 @@ li a {
   padding-top: 1rem;
   padding-bottom: 0.25rem;
   margin-bottom: 0rem;  
-  border-bottom: 1px solid #9effd9;
-  box-shadow: 0 1px 0 #c5ffe8;
+  border-bottom: 1px solid #7fceaf;
+  box-shadow: 0 1px 0 #b2e1cf;
 }
 .masthead-title {
   width: 130%;
@@ -407,8 +407,8 @@ a.sidebar-nav-item:focus {
   display: flex;
   justify-content: center;
   padding-inline: 4px;
-  border: 1px solid #9effd9;
-  box-shadow: 0 0 0 1px #c5ffe8;
+  border: 1px solid #7fceaf;
+  box-shadow: 0 0 0 1px #b2e1cf;
   color: #303030;
 }
 .page-title,
